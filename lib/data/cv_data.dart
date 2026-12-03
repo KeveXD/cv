@@ -103,7 +103,7 @@ abstract class CvData {
     'Fejlesztői eszközök magabiztos használata',
     'AI-eszközök és ágensek használata',
     'Proaktív hozzáállás, csapatmunka',
-    'Hatékony kommunikáció',
+    'Jó kommunikáció',
   ];
   static final List<String> enSkills = [
     'Flutter, Dart',
