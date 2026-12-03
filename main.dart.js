@@ -73291,7 +73291,7 @@ $.a8=B.ap
 $.akQ=A.r(t.N,A.a9("a2<kk>(y,aR<y,y>)"))
 $.al2=A.r(t.C_,t.lT)
 $.h4=null
-$.apX=A.c(["Flutter, Dart","Mobilarchitekt\xfar\xe1k alapos ismerete","Fejleszt\u0151i eszk\xf6z\xf6k magabiztos haszn\xe1lata","AI-eszk\xf6z\xf6k \xe9s \xe1gensek haszn\xe1lata","Proakt\xedv hozz\xe1\xe1ll\xe1s, csapatmunka","Hat\xe9kony kommunik\xe1ci\xf3"],t.s)
+$.apX=A.c(["Flutter, Dart","Mobilarchitekt\xfar\xe1k alapos ismerete","Fejleszt\u0151i eszk\xf6z\xf6k magabiztos haszn\xe1lata","AI-eszk\xf6z\xf6k \xe9s \xe1gensek haszn\xe1lata","Proakt\xedv hozz\xe1\xe1ll\xe1s, csapatmunka","J\xf3 kommunik\xe1ci\xf3"],t.s)
 $.apW=A.c(["Flutter, Dart","Strong knowledge of mobile architectures","Proficient use of development tools","AI tools and agents","Proactive approach and teamwork","Effective communication"],t.s)
 $.ah4=function(){var s=t.N
 return A.c([A.au(["hu","Angol","en","English (Professional working proficiency)"],s,s),A.au(["hu","Magyar","en","Hungarian (Native)"],s,s)],A.a9("w<aR<y,y>>"))}()
