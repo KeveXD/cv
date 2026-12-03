@@ -99,60 +99,80 @@ abstract class CvData {
   // Készségek
   static final List<String> huSkills = [
     'Flutter, Dart',
-    'REST API integráció',
-    'Git verziókezelés',
-    'Android, Kotlin',
-    'Szoftverarchitektúra minták és tervezési elvek ismerete'
+    'Mobilarchitektúrák alapos ismerete',
+    'Fejlesztői eszközök magabiztos használata',
+    'AI-eszközök és ágensek használata',
+    'Proaktív hozzáállás, csapatmunka',
+    'Hatékony kommunikáció',
   ];
   static final List<String> enSkills = [
     'Flutter, Dart',
-    'REST API integration',
-    'Git',
-    'Android, Kotlin',
-    'Software architecture patterns & design principles'
+    'Strong knowledge of mobile architectures',
+    'Proficient use of development tools',
+    'AI tools and agents',
+    'Proactive approach and teamwork',
+    'Effective communication',
   ];
 
   // Rólam
-  static const String huAboutMe = "Szakmai fókuszom elsősorban a mobilfejlesztés. Flutterrel dolgoztam korábbi és jelenlegi munkahelyemen, egyetemi és saját projekteken is. Ebben vagyok igazán jó. Az informatika azon területeit szeretem, ahol gondolkodni kell, rendszert, automatizálást építeni, skálázható jól struktúrált megoldásokat kell tervezni.";
+  static const String huAboutMe = "Mobilfejlesztőként elsősorban Flutterrel dolgozom, munkahelyi, egyetemi és saját projektekben szerzett tapasztalattal. Erősségem a mobilarchitektúrák átlátása, valamint skálázható, jól strukturált alkalmazások tervezése és megvalósítása. A fejlesztés során tudatosan használok AI-eszközöket és ágenseket. Proaktívan keresem a megoldásokat, és hatékonyan működöm együtt a csapattal.";
 
-  static const String enAboutMe = "My professional focus is primarily on mobile development. I have worked with Flutter at my previous and current job, as well as on university and personal projects. This is where I am most experienced. I am most interested in areas of IT that require analytical thinking, building systems and automation, and designing scalable, well-structured solutions.";
+  static const String enAboutMe = "I am a mobile developer focused on Flutter, with experience across professional, university and personal projects. My strengths are understanding mobile architectures and designing and building scalable, well-structured applications. I use AI tools and agents throughout development, take a proactive approach to problem-solving and collaborate effectively with my team.";
   static final List<ExperienceItem> workExperience = [
     ExperienceItem(
-      huDuration: '2024 január - 2025 október',
-      enDuration: 'January 2024 - October 2025',
+      huDuration: '2026 augusztus - jelenleg',
+      enDuration: 'August 2026 - present',
+      huCompany: 'Sensomedia',
+      enCompany: 'Sensomedia',
+      huJobTitle: 'Mobilfejlesztő',
+      enJobTitle: 'Mobile Developer',
+      huDetails: [
+        'Flutter-alapú mobilalkalmazások teljes körű fejlesztése a tervezéstől az áruházi megjelenésig',
+        'Áruházi oldalak kezelése, alkalmazások karbantartása és frissítése',
+        'Funkcióötletek kidolgozása, felületek és mobilarchitektúrák tervezése',
+        'Folyamatos egyeztetés a backendfejlesztőkkel és szoros együttműködés AI-eszközökkel és ágensekkel',
+      ],
+      enDetails: [
+        'End-to-end development of Flutter mobile apps, from planning to app store release',
+        'Managing store listings, maintaining apps and delivering updates',
+        'Developing feature ideas and designing interfaces and mobile architectures',
+        'Coordinating with backend developers and working closely with AI tools and agents',
+      ],
+    ),
+    ExperienceItem(
+      huDuration: '2024 január - 2025 szeptember',
+      enDuration: 'January 2024 - September 2025',
       huCompany: 'Ulyssys Kft.',
       enCompany: 'Ulyssys Ltd.',
-      huJobTitle: 'Mobil szoftverfejlesztő',
-      enJobTitle: 'Mobile Software Developer',
+      huJobTitle: 'Mobil szoftverfejlesztő gyakornok',
+      enJobTitle: 'Mobile Software Developer Intern',
       huDetails: [
         'Mobilgazda app funkcióinak kialakítása',
         'Adatbázis-kezelés és szerverrel való kommunikáció',
         'Illeszkedő design kialakítása és keretrendszerbe passzoló kód írása',
         'Belső rendszer átirása Flutter keretbe (frontend oldal)',
-        'Megkapott designok és widgetek implementálása, szerverről érkező adatok feldolgozása',
       ],
       enDetails: [
         'Development of Mobilegazda app features',
         'Database management and server communication',
         'Implementing matching design and framework-compliant code',
         'Rewriting an internal system to the Flutter framework (frontend)',
-        'Implementing provided designs and widgets, processing data from the server',
       ],
     ),
     ExperienceItem(
       huDuration: '2023 - jelenleg',
       enDuration: '2023 - present',
-      huCompany: 'Mathias Corvinus Collegium (MCC)',
-      enCompany: 'Mathias Corvinus Collegium (MCC)',
-      huJobTitle: 'FIT Program Oktató',
-      enJobTitle: 'FIT Program Instructor',
+      huCompany: 'Nemzeti Tehetség Központ (NTK)',
+      enCompany: 'Nemzeti Tehetség Központ (NTK)',
+      huJobTitle: 'Fiatal Tehetség Program (FIT) oktató',
+      enJobTitle: 'Young Talent Program (FIT) Instructor',
       huDetails: [
-        'Előadások és interaktív foglalkozások tartása általános iskolások számára a FIT programban',
-        'Fókusz a tudatos internet használat és online viselkedés és annak veszélyeire való felhívás',
+        'Előadások és interaktív foglalkozások tartása általános iskolásoknak az NTK FIT keretében',
+        'Tudatos internethasználat és felelős online viselkedés oktatása, az online veszélyek bemutatása',
       ],
       enDetails: [
-        'Holding lectures and interactive sessions for primary school students in the FIT program',
-        'Focus on promoting responsible internet usage and online conduct',
+        'Delivering lectures and interactive sessions for primary school students in NTK FIT',
+        'Teaching responsible internet use and online conduct, with a focus on online risks',
       ],
     ),
 
